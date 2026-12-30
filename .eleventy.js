@@ -118,6 +118,8 @@ module.exports = async function(eleventyConfig) {
   eleventyConfig.addPassthroughCopy("src/fonts");
   eleventyConfig.addPassthroughCopy("src/icons");
   eleventyConfig.addPassthroughCopy("src/videos");
+  // Describes Chabeau to services that it signs in to. Released versions depend on the address.
+  eleventyConfig.addPassthroughCopy("src/chabeau");
   eleventyConfig.addPassthroughCopy("CNAME");
 
   // Add date filters

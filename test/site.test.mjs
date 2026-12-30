@@ -1,4 +1,5 @@
 import assert from "node:assert/strict";
+import { readFile } from "node:fs/promises";
 import { before, test } from "node:test";
 import Eleventy from "@11ty/eleventy";
 
@@ -70,4 +71,10 @@ test("Atom feed is newest first with escaped HTML and absolute content URLs", ()
   assert.doesNotMatch(entries[0], /&amp;lt;p&amp;gt;/);
   const dates = entries.map(entry => entry.match(/<updated>(.*?)<\/updated>/)[1]);
   assert.deepEqual(dates, [...dates].sort().reverse());
+});
+
+test("Chabeau's client document states its own address and the app's port", async () => {
+  const client = JSON.parse(await readFile("src/chabeau/client.json", "utf8"));
+  assert.equal(client.client_id, "https://permacommons.org/chabeau/client.json");
+  assert.ok(client.redirect_uris.includes("http://127.0.0.1:28462/oauth/callback"));
 });

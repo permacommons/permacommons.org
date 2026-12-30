@@ -1,0 +1,121 @@
+WEBVTT
+
+00:00:00.800 --> 00:00:03.240
+Chabeau is a chat interface for the terminal.
+
+00:00:03.360 --> 00:00:06.760
+It is free, open source, and just one command.
+
+00:00:07.833 --> 00:00:11.193
+It works with OpenAI, Anthropic, Google Gemini,
+
+00:00:11.193 --> 00:00:15.313
+OpenRouter, and many other providers, or with a model on your own computer.
+
+00:00:16.393 --> 00:00:20.153
+To switch models, type to search, and press Enter.
+
+00:00:29.466 --> 00:00:32.186
+Replies are formatted as they arrive, with tables,
+
+00:00:32.186 --> 00:00:33.826
+links and highlighted code.
+
+00:00:36.606 --> 00:00:40.166
+Control B selects a code block, so you can copy it,
+
+00:00:40.166 --> 00:00:41.326
+or save it to a file.
+
+00:00:50.683 --> 00:00:53.923
+When a reply is almost right, you don’t have to start over.
+
+00:00:54.443 --> 00:00:56.643
+Refine rewrites it the way you ask.
+
+00:01:00.763 --> 00:01:03.843
+And Control N applies the same instruction again.
+
+00:01:07.316 --> 00:01:10.556
+Character cards give the model a personality and a background.
+
+00:01:11.556 --> 00:01:14.476
+Chabeau reads the widely used version two format.
+
+00:01:15.276 --> 00:01:18.596
+This is Hypatia, the astronomer of Alexandria.
+
+00:01:19.796 --> 00:01:21.996
+A persona tells the model who you are.
+
+00:01:22.836 --> 00:01:26.636
+Here, you are Calliope, the muse of epic poetry.
+
+00:01:40.866 --> 00:01:43.426
+With built-in tools, a model can read files,
+
+00:01:43.426 --> 00:01:45.386
+run commands, and search the web.
+
+00:01:46.466 --> 00:01:50.586
+They are off at first, and by default, Chabeau asks you before it runs one.
+
+00:01:54.286 --> 00:01:56.526
+Afterwards, you can inspect what was sent,
+
+00:01:56.526 --> 00:01:57.526
+and what came back.
+
+00:02:00.566 --> 00:02:03.566
+MCP servers connect Chabeau to other software,
+
+00:02:03.766 --> 00:02:06.526
+such as this example of a telescope booking system.
+
+00:02:08.386 --> 00:02:10.666
+A server can ask you questions in a form.
+
+00:02:16.286 --> 00:02:19.466
+And if you allow it, it can use your chat model,
+
+00:02:19.666 --> 00:02:21.386
+here to write an announcement.
+
+00:02:31.966 --> 00:02:36.246
+If a model reasons before it answers, you can follow along in a side panel.
+
+00:02:42.616 --> 00:02:44.976
+Save a chat, and continue it another day.
+
+00:02:47.336 --> 00:02:49.736
+Chabeau also shows how many tokens you used,
+
+00:02:49.736 --> 00:02:52.816
+and, if the provider reports it, what they cost.
+
+00:02:55.383 --> 00:02:57.503
+Control P finds every command.
+
+00:02:59.203 --> 00:03:02.203
+There are ten themes to choose from, and you can also make your own.
+
+00:03:11.300 --> 00:03:14.380
+A chat model can also ask an image model for a picture.
+
+00:03:17.580 --> 00:03:21.220
+In terminals that support graphics, it appears right in the conversation.
+
+00:03:23.733 --> 00:03:25.693
+You can paste a picture from the clipboard,
+
+00:03:26.613 --> 00:03:27.933
+and say what to change.
+
+00:03:31.633 --> 00:03:33.273
+An image model then edits it.
+
+00:03:42.133 --> 00:03:45.133
+Chabeau runs on Linux, macOS and Windows.
+
+00:03:45.333 --> 00:03:48.093
+It is in the public domain, and you can find it on GitHub.

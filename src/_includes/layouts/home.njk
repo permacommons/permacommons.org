@@ -26,10 +26,13 @@ layout: layouts/base.njk
     <div class="projects-layout">
       {{ project_list(projects) }}
       <figure class="project-preview">
-        <a href="/images/chabeau-code-preview.png" aria-label="View the full-size Chabeau screenshot">
-          <img src="/images/chabeau-code-preview.png" width="1200" height="800" alt="Chabeau's terminal interface displaying Python, JavaScript, and SQL code with syntax highlighting." loading="lazy" decoding="async">
+        <a href="/videos/chabeau-0.8.0/chabeau-trailer.mp4" aria-label="Watch the Chabeau trailer, 4 minutes with sound">
+          <picture>
+            <source srcset="/videos/chabeau-0.8.0/chabeau-still.webp" media="(prefers-reduced-motion: reduce)">
+            <img src="/videos/chabeau-0.8.0/chabeau-loop.webp" width="1200" height="750" alt="Chabeau in a terminal, showing a table and code, a character, a tool that asks for permission, a form, color themes, and an edited image." loading="lazy" decoding="async">
+          </picture>
         </a>
-        <figcaption><span>Chabeau in use</span> A conversation with code, right in the terminal.</figcaption>
+        <figcaption><span>Chabeau in use</span> <a href="/videos/chabeau-0.8.0/chabeau-trailer.mp4">Watch the trailer</a> (4 minutes, with sound)</figcaption>
       </figure>
     </div>
   </div>

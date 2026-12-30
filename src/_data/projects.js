@@ -8,7 +8,7 @@ module.exports = [
   {
     "title": "Chabeau",
     "logo": "/images/chabeau.png",
-    "blurb": "A feature-packed chatbot interface for the terminal",
+    "blurb": "Chat with AI models in your terminal, with tools, characters, and images.",
     "url": "https://github.com/permacommons/chabeau"
   }
 ];

@@ -74,11 +74,15 @@ Font Awesome Free uses multiple licenses:
 
 Copyright (c) 2024 Fonticons, Inc. All brand icons are trademarks of their respective owners.
 
-## Project Screenshots
+## Project Videos
 
-### Chabeau Code Preview
-- **Source**: Existing Permacommons recording, [syntax.mp4](https://permacommons.org/videos/chabeau-0.7.0/syntax.mp4)
-- **Local Source**: `src/videos/chabeau-0.7.0/syntax.mp4`, frame at 7 seconds
-- **Local File**: `src/images/chabeau-code-preview.png`
+### Chabeau Trailer
+- **Source**: Recorded with Chabeau 0.8.0, using the [trailer tooling](https://github.com/permacommons/chabeau/tree/main/trailer) in its repository
+- **Local Files**:
+  - `src/videos/chabeau-0.8.0/chabeau-trailer.mp4` (narrated film)
+  - `src/videos/chabeau-0.8.0/chabeau-trailer.vtt` (its subtitles)
+  - `src/videos/chabeau-0.8.0/chabeau-loop.webp` (animation without sound)
+  - `src/videos/chabeau-0.8.0/chabeau-still.webp` (a frame of the animation, for visitors who prefer reduced motion)
 - **License**: CC0-1.0, as provided by this repository's `LICENSE`
-- **Usage**: Unmodified frame showing Chabeau in the home page's project section
+- **Voice**: Synthetic, generated with [Fish Audio](https://fish.audio)
+- **Usage**: Animation and trailer in the home page's project section
